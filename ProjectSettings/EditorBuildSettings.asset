@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/RussianRulleteMain.unity
+    guid: 2329e511d2cee0b4b9bdee57d088ca92
+  - enabled: 1
+    path: Assets/Scenes/RussianRullette.unity
+    guid: 35cb1ddc6c14c454a9717389e10cd133
+  - enabled: 1
+    path: Assets/Scenes/RussianRulleteWin.unity
+    guid: 8670c78aecec3b44a965e56c87a0168d
+  - enabled: 1
+    path: Assets/Scenes/RussianRulleteLoose.unity
+    guid: a883a1e8cf618df4cb50b8e28f123d9d
+  m_configObjects: {}
